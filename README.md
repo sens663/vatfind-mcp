@@ -1,5 +1,7 @@
 # VATFind MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sens663-vatfind-mcp-6b62a9c6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sens663-vatfind-mcp-6b62a9c6)
+
 <img src="https://vatfind.com/vatfind-logo-512.png" alt="VATFind logo" width="160" height="160" />
 
 VAT and EIN lookup, company identity matching with source evidence, and company-record monitoring for AI agents.
